@@ -6,7 +6,7 @@ Reusable skills for Claude Code projects.
 
 | Skill | Description |
 |-------|-------------|
-| [project-anatomy](./project-anatomy/) | Convert an existing project to the Claude Code project anatomy format (CLAUDE.md, hooks, skills, docs, local context files) |
+| [ai-project-setup](./ai-project-setup/) | Convert an existing project to the Claude Code project anatomy format (CLAUDE.md, hooks, skills, docs, local context files) |
 
 ## Installation
 
@@ -17,7 +17,7 @@ Symlink the skill into your project's `.claude/skills/` directory. Changes you m
 ```bash
 # From your target project root
 mkdir -p .claude/skills
-ln -s /Users/rodcul/dev/claude/skills/project-anatomy .claude/skills/project-anatomy
+ln -s /Users/rodcul/dev/claude/skills/ai-project-setup .claude/skills/ai-project-setup
 ```
 
 ### Option 2: Copy
@@ -27,7 +27,7 @@ Copy the skill directory into your project. Use this when you want a frozen snap
 ```bash
 # From your target project root
 mkdir -p .claude/skills
-cp -r /Users/rodcul/dev/claude/skills/project-anatomy .claude/skills/project-anatomy
+cp -r /Users/rodcul/dev/claude/skills/ai-project-setup .claude/skills/ai-project-setup
 ```
 
 ### Option 3: Install globally
@@ -36,7 +36,7 @@ Symlink into your personal Claude config so the skill is available in every proj
 
 ```bash
 mkdir -p ~/.claude/skills
-ln -s /Users/rodcul/dev/claude/skills/project-anatomy ~/.claude/skills/project-anatomy
+ln -s /Users/rodcul/dev/claude/skills/ai-project-setup ~/.claude/skills/ai-project-setup
 ```
 
 ## Development

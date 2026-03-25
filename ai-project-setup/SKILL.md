@@ -1,5 +1,5 @@
 ---
-name: project-anatomy
+name: ai-project-setup
 description: Convert an existing project to the Claude Code project anatomy format. Use when the user wants to "set up claude code", "add claude to my project", "scaffold claude structure", "create CLAUDE.md", "add skills to project", "add hooks", "set up project for claude", "convert project for claude code", or "initialize claude code project".
 ---
 
